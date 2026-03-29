@@ -38,32 +38,6 @@ app/
             └── drawable/
                 └── star.png
 ```
----
-## 📲 Installation de l’APK
-
-Pour installer l’APK de ce projet Android :
-
-1. **Compiler l’application**  
-   - Ouvrir le projet dans **Android Studio**.  
-   - Aller dans le menu **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-   - <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/f8013d07-8ca0-44f1-ba68-70147e031e22" />
-   - Le fichier APK sera généré dans le dossier :  
-     ```
-     app/build/outputs/apk/debug/app-debug.apk
-     ```
-2. **Transférer l’APK sur votre appareil Android**  
-   - Copier le fichier `app-debug.apk` sur votre smartphone (via câble USB, Bluetooth,...).  
-
-3. **Autoriser les sources inconnues**  
-   - Sur votre appareil Android, aller dans **Paramètres > Sécurité**.  
-   - Activer l’option **Installer des applications depuis des sources inconnues**.  
-
-4. **Installer l’APK**  
-   - Ouvrir le fichier `app-debug.apk` sur votre smartphone.  
-   - Suivre les instructions pour installer l’application.  
-
-5. **Lancer l’application**  
-   - Une fois installée, l’application sera disponible dans le menu des applications sous le nom **PizzaRecipes**.
 
 ---
 
@@ -95,7 +69,10 @@ Pour installer l’APK de ce projet Android :
 ## 🖥️ Exemple d’exécution
 - 
 
-https://github.com/user-attachments/assets/608e4919-65c1-443a-aaa5-1e9d356c5cd3
+https://github.com/user-attachments/assets/84709dc5-6c98-4910-b6a4-e77dfbaba99f
+
+
+
 
 
 ## 💡 Concepts pratiqués
@@ -110,7 +87,7 @@ https://github.com/user-attachments/assets/608e4919-65c1-443a-aaa5-1e9d356c5cd3
 ---
 
 ## 🧑‍💻 Auteur
-👤 **Agouram Hassan**  
+👤 **Majjati Mohamed Taha**  
 📱 Développement Android Java  
 🎓 Instructor : **Mr. LACHGAR**  
-📅 29 Mars 2026
+📅 28 Mars 2026
